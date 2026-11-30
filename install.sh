@@ -1,7 +1,7 @@
 #!/bin/sh
-# Near Sessions KR(near-sessions-kr): Herdr 앱에 「세션 관리」 창, 「히스토리」 패널, 한글 사이드바를 더한다.
+# Near Control KR(near-control-kr): Herdr 앱에 「세션 관리」 창, 「히스토리」 패널, 한글 사이드바를 더한다.
 #   sh install.sh                    설치(이미 있으면 이 폴더의 버전으로 바꾼다)하고 레이아웃을 history-sidebar 로 바꾼다
-#   sh install.sh --layout history   기본 사이드바에 히스토리만 더한 레이아웃으로 바꾼다
+#   sh install.sh --layout history   Herdr 기본 사이드바를 쓰는 레이아웃으로 바꾼다
 #   sh install.sh --status           설치한 버전과 이 폴더의 버전
 #   sh install.sh --remove           이 키트가 설치한 것만 지운다
 #   sh install.sh --force            이 키트가 설치하지 않은 같은 이름의 모드나 레이아웃이 있어도 바꾼다

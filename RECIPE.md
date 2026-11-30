@@ -1,8 +1,8 @@
-# Near Sessions KR
+# Near Control KR
 
 Herdr에서 닫은 에이전트 세션을 찾아 원래 폴더와 스페이스에서 이어서 합니다. 이름이 기억나지 않으면 쓰던 에이전트(Claude Code, Codex, Antigravity)에게 물어 찾고, 관련된 세션 여러 개는 새 세션 하나로 합칩니다. 히스토리 패널에서는 맡긴 일의 진행 상태와 요약을 보고, 문서 보기로 에이전트가 만든 HTML을 Herdr 안에서 엽니다. 한글 사이드바는 스페이스를 컴퓨터별로 묶고, 재부팅 뒤 이전 대화를 다시 엽니다.
 
-![Near Sessions KR](preview.png)
+![Near Control KR](preview.png)
 
 레이아웃은 두 가지입니다. 둘 다 세션 관리와 히스토리를 보여 주며, `history-sidebar` 는 한글 사이드바를, `history` 는 Herdr 기본 사이드바를 씁니다.
 

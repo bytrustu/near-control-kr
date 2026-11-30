@@ -1,4 +1,4 @@
-# Near Sessions KR 자세한 설명
+# Near Control KR 자세한 설명
 
 기능별 설명, 설정, 동작 방식, 문제 해결을 모았습니다. 설치와 간단한 쓰는 법은 [README](../README.md)에 있습니다.
 

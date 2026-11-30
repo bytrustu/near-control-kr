@@ -1,8 +1,14 @@
 # 바뀐 것
 
+## 0.4.1 · 2026-11-30
+
+- 이름을 Near Control KR로 바꿨습니다. 저장소 주소는 `bytrustu/near-control-kr`입니다. 예전 주소로 받은 폴더에서도 `git pull`은 그대로 됩니다.
+- README를 짧게 줄이고, 기능별 자세한 설명은 `docs/guide.md`로 옮겼습니다.
+- 모드와 레이아웃은 0.4.0과 같습니다.
+
 ## 0.4.0 · 2026-11-30
 
-- 이름을 Near Sessions KR로 바꿨습니다. 저장소 주소도 `bytrustu/near-sessions-kr`로 바뀌었습니다. 예전 주소로 받은 폴더에서도 `git pull`은 그대로 됩니다.
+- 이름을 Near Sessions KR로 바꿨습니다.
 - 세션 관리: 탭 줄의 「세션 관리」 단추로 Herdr에서 실행한 Claude Code, Codex, Antigravity 세션을 모아 봅니다. 터미널을 닫은 세션도 목록에 남아, 「이어서 하기」로 원래 스페이스와 폴더에서 다시 엽니다.
   - 이름, 폴더, 세션 ID로 검색하고 상태, 폴더, 스페이스, 에이전트, 기간, 컴퓨터로 좁힙니다. 폴더별이나 날짜별로 묶어 봅니다.
   - 에이전트에게 묻기: 찾는 작업을 말로 적으면 내가 쓰는 에이전트(Claude Code, Codex, Antigravity)가 세션 목록에서 맞는 세션을 골라 줍니다.

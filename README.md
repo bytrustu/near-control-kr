@@ -1,12 +1,12 @@
-<h1 align="center">Near Sessions KR</h1>
+<h1 align="center">Near Control KR</h1>
 
 <p align="center">
-  Herdr에서 닫은 세션을 찾아 다시 여는 한국어 키트입니다.<br>
+  Herdr에서 맡긴 일의 진행 상태를 보고, 닫은 세션을 찾아 다시 여는 한국어 키트입니다.<br>
   세션 관리, 히스토리 패널, 문서 보기, 한글 사이드바를 추가합니다.
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="버전" src="https://img.shields.io/github/v/tag/bytrustu/near-sessions-kr?label=version&color=3159c9"></a>
+  <a href="CHANGELOG.md"><img alt="버전" src="https://img.shields.io/github/v/tag/bytrustu/near-control-kr?label=version&color=3159c9"></a>
   <img alt="macOS · Herdr 0.1.16 · 0.1.17" src="https://img.shields.io/badge/macOS-Herdr%200.1.16%20%C2%B7%200.1.17-4b5563">
   <img alt="Claude Code · Codex · Antigravity" src="https://img.shields.io/badge/agents-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Antigravity-4b5563">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-4b5563"></a>
@@ -30,8 +30,8 @@ Claude Code, Codex, Antigravity를 지원합니다.
 ## 설치
 
 ```sh
-git clone https://github.com/bytrustu/near-sessions-kr.git
-cd near-sessions-kr
+git clone https://github.com/bytrustu/near-control-kr.git
+cd near-control-kr
 sh install.sh
 ```
 

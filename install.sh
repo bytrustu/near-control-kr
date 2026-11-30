@@ -1,5 +1,5 @@
 #!/bin/sh
-# herdr-history-ko: Herdr 앱에 「히스토리」 패널과 한글 사이드바를 더한다.
+# Near Sessions KR(herdr-history-ko): Herdr 앱에 「세션 관리」 창, 「히스토리」 패널, 한글 사이드바를 더한다.
 #   sh install.sh                    설치(이미 있으면 이 폴더의 버전으로 바꾼다)하고 레이아웃을 history-sidebar 로 바꾼다
 #   sh install.sh --layout history   기본 사이드바에 히스토리만 더한 레이아웃으로 바꾼다
 #   sh install.sh --status           설치한 버전과 이 폴더의 버전
@@ -12,7 +12,7 @@ APP="${HERDR_APP_HOME:-$HOME/.config/herdr-app}"
 KIT="herdr-history-ko"
 RECORD="$APP/.$KIT"
 VERSION="$(tr -d ' \n' < "$HERE/VERSION")"
-MODS="request-log doc-view sidebar-spaces sidebar-agents sidebar-chrome"
+MODS="request-log doc-view session-hub sidebar-spaces sidebar-agents sidebar-chrome"
 LAYOUTS="history history-sidebar"
 
 say() { printf '%s\n' "$*"; }
@@ -70,7 +70,7 @@ if [ "$mode" = remove ]; then
     if ours_mod "$m"; then rm -rf "${APP:?}/mods/$m"; fi
   done
   rm -f "$RECORD"
-  say "지웠습니다. 정리해 둔 기록은 ~/.cache/herdr-request-log, ~/.cache/herdr-doc-view, ~/.local/state/herdr-revive 에 남아 있습니다. 필요 없으면 그 폴더도 지우세요."
+  say "지웠습니다. 정리해 둔 기록은 ~/.cache/herdr-request-log, ~/.cache/herdr-doc-view, ~/.local/state/herdr-revive, ~/.local/state/herdr-sessions 에 남아 있습니다. 필요 없으면 그 폴더도 지우세요."
   exit 0
 fi
 

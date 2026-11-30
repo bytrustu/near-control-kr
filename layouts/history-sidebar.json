@@ -87,6 +87,19 @@
               "window_drag": true
             },
             {
+              "id": "sessions-toggle",
+              "type": "block",
+              "content": {
+                "mod": "session-hub",
+                "props": {
+                  "role": "toggle"
+                }
+              },
+              "size": {
+                "px": 100
+              }
+            },
+            {
               "id": "requests-toggle",
               "type": "block",
               "content": {
